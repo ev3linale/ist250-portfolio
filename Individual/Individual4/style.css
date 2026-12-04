@@ -1,0 +1,580 @@
+/* ---------- MAIN ---------- */
+
+body {
+    font-family: "source-sans-3", sans-serif;
+    background-color: #f5f3ed;
+    color: #343A40;
+    line-height: 1.6;
+    font-size: 18px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "garamond-premier-pro", Georgia, serif;
+  font-size: 32px;
+}
+
+
+/* ---------- NAV FOR HOME PAGE ---------- */
+
+.hero-header {
+  background-image: linear-gradient(rgb(0 0 0 / 60%), rgb(0 0 0 / 20%)), url("images/gameplay-3.png");
+  background-size: cover;
+  background-position: center;
+  color: #f5f3ed;
+  min-height: 100vh;
+}
+
+.hero-header::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 20px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 20'%3E%3Cpath fill='%23f5f3ed' d='M0 10 Q25 -4 50 10 T100 10 V20 H0Z'/%3E%3C/svg%3E");
+    background-repeat: repeat-x;
+    background-size: 100px 20px;
+}
+
+.hero-header nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: auto;
+    min-height: 0;
+    padding: 30px 50px;
+}
+
+.hero-header nav a {
+  color: #f5f3ed;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.hero-header h1 {
+    text-align: center;
+    font-size: 32px;
+    line-height: 1.3;
+    color: #f5f3ed;
+    position: relative;
+    top: 150px;
+}
+
+#home-heading {
+  animation: headingFade 1.5s ease-in;
+}
+
+@keyframes headingFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.logo {
+    max-width: 200px;
+    height: auto;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    list-style-type: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: #92c95b;
+}
+
+/* ----------- CONTENT FOR HOME PAGE -----------*/
+
+@media (min-width: 768px) {
+  .rally-feature + .rally-feature {
+    border-left: 1px solid #ddd;
+  }
+}
+
+.features {
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+.facilities {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 60px;
+    gap: 100px;
+    border-radius: 20px;
+}
+
+.facilities img {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+}
+
+.facilities-info {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.meetup-button {
+    display: inline-block;
+    width: fit-content;
+    padding: 6px 12px;
+    background-color: #173b57;
+    color: #f5f3ed;
+    border-radius: 20px;
+    text-decoration: none;
+}
+
+.meetup-button:hover,
+.meetup-button:focus-visible {
+    background-color: #92c95b;
+}
+
+.copyright-bar {
+    background-color: #f5f3ed;
+}
+
+
+/* ----------- NAV FOR OTHER PAGES -----------*/
+
+.page-header {
+    background-color: #173b57;
+    height: auto;
+    min-height: 0;
+    padding: 0;
+}
+
+.page-header .nav-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: auto;
+    min-height: 0;
+    padding: 30px 50px;
+}
+
+.page-header .nav-bar ul {
+    margin: 0;
+}
+
+.page-header .logo {
+    display: block;
+    height: 25px;
+    width: auto;
+}
+
+.page-header .nav-bar a {
+    color: #f5f3ed;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.page-header .nav-bar a:hover {
+    text-decoration: underline;
+    color: #92c95b;
+}
+
+
+/* ----------- CONTENT FOR ABOUT PAGE -----------*/
+
+.founder-background {
+    background-color: #a9d5e5;
+    background-image: repeating-linear-gradient(
+        90deg,
+        transparent 0 30px,
+        #f5f3ed 30px 60px
+    );
+}
+
+.founder {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0px auto;
+    padding: 80px;
+    gap: 100px;
+}
+
+.founder img {
+    width: 100%;
+    height: auto;
+}
+
+.founder-text {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-image: url("images/note.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 50px;
+}
+
+.join {
+   display: grid;
+   grid-template-columns: 1fr 1fr;
+   align-items: center;
+   max-width: 1100px;
+   margin: 0px auto;
+   gap: 100px;
+   padding: 60px;
+}
+
+
+#hoshi-img {
+    width: 400px;
+    height: auto;
+}
+
+.join-text {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* ----------- CONTENT FOR MEETUP PAGE -----------*/
+
+.meetup-text {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+    padding: 40px 20px 60px;
+    background-color: #173b57;
+    color: #f5f3ed;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 20'%3E%3Cpath fill='%23f5f3ed' d='M0 10 Q25 -4 50 10 T100 10 V20 H0Z'/%3E%3C/svg%3E");
+    background-repeat: repeat-x;
+    background-position: left bottom;
+    background-size: 100px 20px;
+}
+
+    #caption {
+        color:#92c95b;
+    }
+
+    .meetup {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 30px 20px;
+        text-align: center;
+    }
+
+    .meetup-table {
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    .meetup-table th {
+        background-color: #173b57;
+        color: #f5f3ed;
+    }
+
+    .meetup-table td {
+        background-color: transparent;
+        border:#173b57 1px solid;
+    }
+
+    .meetup-table th,
+    .meetup-table td {
+        padding: 14px 16px;
+        text-align: left;
+    }
+
+    .meetup-table tbody tr:hover {
+        background-color: #92c95b;
+    }
+
+/* ----------- CONTENT FOR HOW TO PLAY PAGE -----------*/
+
+.play-background {
+    text-align: center;
+    padding: 20px;
+
+    background-color: #a9d5e5;
+    background-image: repeating-linear-gradient(
+    90deg, transparent 0 30px,#f5f3ed 30px 60px);
+
+}
+
+.play-text {
+    background-image: url("images/note-2.png");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 300px;
+    padding: 20px;
+}
+
+.play-text h1 {
+    display: block;
+    position: relative;
+    top: 100px;
+}
+
+.rally,
+.kitchen,
+.score {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0px auto;
+    padding: 40px;
+    gap: 50px;
+}
+
+.rally img, 
+.score img,
+.kitchen img {
+    width: 300px;
+    height: auto;
+}
+
+
+/* ----------- CONTENT FOR CONTACT PAGE -----------*/
+
+.btn.contact-button {
+    background-color: #173b57;
+    color: #f5f3ed;
+}
+
+.btn.contact-button:hover,
+.btn.contact-button:focus-visible {
+    background-color: #92c95b;
+    color: #173b57;
+}
+
+/* ----------- CONTENT FOR PHONE VIEW -----------*/
+
+/* Phone footer */
+@media (max-width: 767px) {
+
+    .facilities,
+    .founder,
+    .join,
+    .rally,
+    .kitchen,
+    .score,
+    .meetup,
+    .meetup-text,
+    .features .container,
+    main.container {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+        font-size: 22px;
+    }
+
+   body {
+        font-size: 16px;
+    }
+
+/* Phone Copyright */
+    .copyright-bar {
+        position: static;
+        padding: 16px 0;
+        background-color: #f5f3ed;
+        text-align: center;
+    }
+
+    .copyright-bar p {
+        margin: 0;
+        color: #343a40;
+        font-size: 12px;
+    }
+
+/* Hide the original row of footer links */
+
+    nav[aria-label="Footer navigation"] {
+            display: none;
+        }
+
+/* Sticky Footer Icons */
+    .phone-nav {
+        position: fixed;
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        background-color: #f5f3edac;
+        left: 12px;
+        right: 12px;
+        bottom: 10px;
+        width: auto;
+        border-radius: 50px;
+        overflow: hidden;
+    }
+
+    .phone-nav a {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 3px;
+        min-height: 60px;
+    }
+
+    .phone-nav span {
+        font-size: 20px;
+        line-height: 1;
+    }
+
+/* Leave room to scroll the copyright above the icon bar */
+    body {
+        padding-bottom: calc(76px + env(safe-area-inset-bottom));
+    }
+
+/* NAV */
+    header .nav-bar ul,
+    header .nav-bar #page-links,
+    header .nav-bar .menu-toggle {
+        display: none;
+    }
+
+    .hero-header .nav-bar,
+    .page-header .nav-bar {
+        justify-content: center;
+        padding: 20px 20px;
+    }
+
+/* Homepage */
+    .hero-header {
+        position: relative;
+        min-height: 0;
+        height: 400px;
+        background-size: cover;
+        background-position: center;
+        align-items: center;
+    }
+
+    .hero-header::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 100%;
+        height: 20px;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 20'%3E%3Cpath fill='%23f5f3ed' d='M0 10 Q25 -4 50 10 T100 10 V20 H0Z'/%3E%3C/svg%3E");
+        background-repeat: repeat-x;
+        background-size: 100px 20px;
+        pointer-events: none;
+    }
+
+    .hero-header h1 {
+        font-size: 20px;
+        position: relative;
+        top: 100px;
+    }
+
+    .features {
+    margin: 0;
+}
+
+    .facilities {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        align-items: center;
+        margin: 0;
+    }
+
+    .facilities img {
+        display: block;
+        width: 100%;
+        max-width: 400px;
+        height: 200px;
+        object-fit: cover;
+        object-position: center top;
+        margin: 0 auto;
+    }
+
+/* About Page */
+    .founder,
+    .join {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 50px 16px;
+        text-align: left;
+    }
+
+    #hoshi-img {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+        margin: 0 auto;
+        position: relative;
+        z-index: 1;
+        margin-top: -80px;
+    }
+
+    .founder-text {
+        padding: 50px 20px;
+    }
+
+/* How-to-Play Page */
+    .play-text h1 {
+        top: 110px
+}
+
+    .rally,
+    .kitchen,
+    .score {
+        display: grid;
+        grid-template-columns: 1fr;
+        align-items: center;
+        margin: 0 auto;
+        padding: 30px;
+        gap: 30px;
+    }
+
+    .rally img, 
+    .score img,
+    .kitchen img {
+        width: 200px;
+        height: auto;
+    }
+
+    .kitchen > div:last-child {
+        order: -1;
+    }
+
+
+/* Meetup Page */
+    .meetup {
+        padding: 24px 12px;
+    }
+
+    .meetup-table {
+        width: 100%;
+        min-width: 0;
+        table-layout: fixed;
+        border-collapse: collapse;
+    }
+
+    .meetup-table th,
+    .meetup-table td {
+        padding: 8px 4px;
+        font-size: 14px;
+        line-height: 1.3;
+        text-align: center;
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+
+    .meetup-table th:first-child {
+        width: 30%;
+    }
+}
